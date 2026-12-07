@@ -1,6 +1,6 @@
 on:
   push:
-    branches:[ BASH-CI ]
+    branches:[ BASH-CI, main ]
   pull_request:
 
 jobs:
