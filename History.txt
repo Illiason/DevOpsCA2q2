@@ -1,0 +1,74 @@
+    1  d
+    2  d
+    3  d
+    4  d
+    5  mrkdir DevOpsCA3q1
+    6  mkdir DevOpsCA3q1
+    7  cd D*
+    8  git clone git@github.com:pearse1104/devopsCA2q1.git
+    9  ls
+   10  cd d*
+   11  ls
+   12  gh repo create DevOpsCA2q1 --public --clone 
+   13  gh auth login -h github.com
+   14  git clone git@github.com:Illiason/DevOpsCAq1.git
+   15  ls
+   16  git status
+   17  nano cicd.yml
+   18  git add .
+   19  git status
+   20  git add.
+   21  git add .
+   22  rm -rf DevOpsCAq1   
+   23  git add . 
+   24  git commint -m "4"
+   25  git commit -m "4"
+   26  git push
+   27  git remote remove origin
+   28  git remote add origin git@github.com:Illiason/DevOpsCA2q1.git
+   29  git push -u origin main
+   30  git remote -v
+   31  git remote set-url origin git@github.com:Illiason/DevOpsCAq1.git
+   32  git push -u origin main
+   33  whoami > Me.txt
+   34  history > Histrory.txt
+   35  git add . 
+   36  git commit -m "6"
+   37  git push
+   38  git pull
+   39  git add . 
+   40  git commit -m "6"
+   41  git pull
+   42  git push
+   43  git push hard
+   44  git pull --no-rebase
+   45  git push
+   46  d
+   47  mkdir q2
+   48  cd q2
+   49  git clone git@github.com:pearse1104/devopsCA2q2.git
+   50  ls
+   51  cd d*
+   52  ls
+   53  nano bas*
+   54  git status
+   55  git remote -v
+   56  git remote set-url origin git@github.com:Illiason/DevOpsCA2q2.git
+   57  git add .
+   58  git commit -m "q3"
+   59  git push 
+   60  nano c*
+   61  nano b*
+   62  nano hello.sh
+   63  git checkout -b BASH-CI
+   64  git add . 
+   65  git commit -m "q3"
+   66  git push
+   67  git swith main 
+   68  git switch main 
+   69  git merge BASH-CI
+   70  git add .
+   71  git commit -m "14"
+   72  git push
+   73  whoami > me.txt
+   74  history > History.txt
